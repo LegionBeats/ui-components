@@ -1,4 +1,5 @@
 import type { RegistryEntry } from "./types";
+import { chatcnAudioLevel } from "./components/use-chatcn-audio-level";
 import { morphingButton } from "./components/morphing-button";
 import { interactiveFolderGallery } from "./components/interactive-folder-gallery";
 import { climacode } from "./components/climacode";
@@ -79,6 +80,7 @@ import { mTextHighlight1 } from "./components/m-text-highlight-1";
  *   - an `index.ts` exporting a RegistryEntry
  */
 export const registry: RegistryEntry[] = [
+  chatcnAudioLevel,
   beatPackRail,
   skateDeckRail,
   mTextHighlight1,
